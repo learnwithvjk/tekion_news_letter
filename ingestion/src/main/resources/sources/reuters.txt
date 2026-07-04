@@ -1,4 +1,4 @@
 # Reuters pipe-delimited feed: GUID|TITLE|DESC|PUBDATE_RFC1123|URL|CATEGORY
-reu-5001|AI chip breakthrough accelerates training|Reuters reports chipmakers racing to ship faster AI accelerators.|Tue, 01 Jul 2026 09:15:00 GMT|https://reuters.example/ai-chip-breakthrough|tech
-reu-5002|Storms disrupt flights across Europe|Airlines cancelled hundreds of flights due to severe weather.|Wed, 02 Jul 2026 06:00:00 GMT|https://reuters.example/storms-flights|world
-reu-bad||Missing title should be skipped|Wed, 02 Jul 2026 07:00:00 GMT|https://reuters.example/bad|world
+reu-5001|AI chip breakthrough accelerates training|Reuters reports chipmakers racing to ship faster AI accelerators.|Wed, 01 Jul 2026 09:15:00 +0000|https://reuters.example/ai-chip-breakthrough|tech
+reu-5002|Storms disrupt flights across Europe|Airlines cancelled hundreds of flights due to severe weather.|Thu, 02 Jul 2026 06:00:00 +0000|https://reuters.example/storms-flights|world
+reu-bad||Missing title should be skipped|Thu, 02 Jul 2026 07:00:00 +0000|https://reuters.example/bad|world

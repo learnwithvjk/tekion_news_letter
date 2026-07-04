@@ -37,8 +37,15 @@ public final class SourceSupport {
         return Instant.ofEpochMilli(epochMillis);
     }
 
+    private static final DateTimeFormatter RFC_1123_OFFSET =
+            DateTimeFormatter.ofPattern("EEE, dd MMM yyyy HH:mm:ss Z", Locale.ENGLISH);
+
     public static Instant parseRfc1123(String value) {
-        return ZonedDateTime.parse(value.trim(), DateTimeFormatter.RFC_1123_DATE_TIME.withLocale(Locale.ENGLISH))
-                .toInstant();
+        String trimmed = value.trim();
+        try {
+            return ZonedDateTime.parse(trimmed, DateTimeFormatter.RFC_1123_DATE_TIME).toInstant();
+        } catch (Exception ignored) {
+            return ZonedDateTime.parse(trimmed, RFC_1123_OFFSET).toInstant();
+        }
     }
 }
