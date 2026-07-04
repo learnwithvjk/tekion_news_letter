@@ -21,6 +21,7 @@
     <modules>
         <module>commons</module>
         <module>ingestion</module>
+        <module>news-controller</module>
     </modules>
 
     <properties>
