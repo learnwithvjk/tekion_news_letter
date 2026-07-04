@@ -1,0 +1,4 @@
+ID,Title,Description,SourceName,Published,ArticleURL,Category
+mw-4001,Startup raises funding for EV batteries,MarketWatch notes strong investor interest in EV supply chains.,MarketWatch,2026-07-01T11:45:00Z,https://marketwatch.example/ev-battery-funding,startups
+mw-4002,Retail sales beat expectations,Consumer spending remained resilient last month.,MarketWatch,2026-07-02T08:00:00Z,https://marketwatch.example/retail-sales,business
+mw-bad,Broken date row,This row has an unparseable date.,MarketWatch,not-a-date,https://marketwatch.example/bad,business

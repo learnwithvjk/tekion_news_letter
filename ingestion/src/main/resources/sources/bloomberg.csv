@@ -1,0 +1,4 @@
+story_id,headline_text,blurb,outlet,ts_epoch_ms,url,topic
+bb-3001,AI chip breakthrough accelerates training,Bloomberg coverage of the new AI accelerator chip.,Bloomberg,1782897000000,https://bloomberg.example/ai-chip-breakthrough,tech
+bb-3002,Oil prices climb on supply concerns,Crude futures rose after unexpected inventory draws.,Bloomberg,1782914400000,https://bloomberg.example/oil-prices,markets
+bb-bad,,Missing headline should be skipped,Bloomberg,1782918000000,https://bloomberg.example/bad,markets

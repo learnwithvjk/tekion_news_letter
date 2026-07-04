@@ -1,0 +1,28 @@
+{
+  "articles": [
+    {
+      "id": "tc-1001",
+      "headline": "AI chip breakthrough accelerates training",
+      "abstract": "A new AI chip design claims major training speedups for large models.",
+      "published_at": "2026-07-01T09:00:00Z",
+      "link": "https://techcrunch.example/ai-chip-breakthrough",
+      "section": "tech"
+    },
+    {
+      "id": "tc-1002",
+      "headline": "Startup raises funding for EV batteries",
+      "abstract": "Series B funding will expand battery manufacturing capacity.",
+      "published_at": "2026-07-01T11:30:00Z",
+      "link": "https://techcrunch.example/ev-battery-funding",
+      "section": "startups"
+    },
+    {
+      "id": "tc-bad",
+      "headline": "",
+      "abstract": "Missing title should be skipped.",
+      "published_at": "2026-07-01T12:00:00Z",
+      "link": "https://techcrunch.example/bad",
+      "section": "tech"
+    }
+  ]
+}

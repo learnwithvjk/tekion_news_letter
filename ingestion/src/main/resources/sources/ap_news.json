@@ -1,0 +1,28 @@
+{
+  "results": [
+    {
+      "articleId": "ap-2001",
+      "titleText": "AI chip breakthrough accelerates training",
+      "summaryText": "AP reports a chipmaker unveiled hardware that speeds AI model training.",
+      "publishedEpochMs": 1782896400000,
+      "canonicalUrl": "https://ap.example/ai-chip-breakthrough",
+      "topicCode": "tech"
+    },
+    {
+      "articleId": "ap-2002",
+      "titleText": "Central bank holds interest rates steady",
+      "summaryText": "Policy makers kept rates unchanged amid mixed inflation signals.",
+      "publishedEpochMs": 1782903600000,
+      "canonicalUrl": "https://ap.example/rates-steady",
+      "topicCode": "business"
+    },
+    {
+      "articleId": "ap-bad",
+      "titleText": "Broken timestamp article",
+      "summaryText": "This row has an invalid timestamp field type in a sibling fixture path.",
+      "publishedEpochMs": "not-a-number",
+      "canonicalUrl": "https://ap.example/bad",
+      "topicCode": "world"
+    }
+  ]
+}
